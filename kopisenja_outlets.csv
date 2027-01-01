@@ -1,0 +1,11 @@
+outlet_id,outlet_name,city,outlet_type,open_date,seats,monthly_rent_idr,staff_count
+KS01,Kopi Senja Dago,Bandung,Kampus,2022-02-14,60,5000000,4
+KS02,Kopi Senja Paskal Mall,Bandung,Mall,2023-05-20,45,18000000,5
+KS03,Kopi Senja Antapani,Bandung,Residensial,2023-11-01,40,4000000,4
+KS04,Kopi Senja Sudirman,Jakarta,Perkantoran,2022-08-08,50,20000000,4
+KS05,Kopi Senja Senayan Mall,Jakarta,Mall,2023-03-10,55,28000000,5
+KS06,Kopi Senja Kuningan,Jakarta,Perkantoran,2024-01-15,38,22000000,4
+KS07,Kopi Senja Kaliurang,Yogyakarta,Kampus,2023-08-17,70,3500000,4
+KS08,Kopi Senja Prawirotaman,Yogyakarta,Residensial,2024-06-01,42,4000000,4
+KS09,Kopi Senja Tunjungan,Surabaya,Mall,2024-09-09,48,16000000,5
+KS10,Kopi Senja Citraland,Surabaya,Residensial,2025-07-01,44,5000000,4

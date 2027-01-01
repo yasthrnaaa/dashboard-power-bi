@@ -1,0 +1,16 @@
+product_name,category,price_regular_idr,cogs_ratio,launch_date
+Kopi Susu Senja,Kopi,25000,0.3,2022-01-01
+Americano,Kopi,22000,0.24,2022-01-01
+Cafe Latte,Kopi,28000,0.31,2022-01-01
+Cappuccino,Kopi,28000,0.31,2022-01-01
+Caramel Macchiato,Kopi,32000,0.33,2022-01-01
+Es Kopi Aren,Kopi,24000,0.3,2022-01-01
+Matcha Latte,Non-Kopi,30000,0.36,2022-01-01
+Cokelat Klasik,Non-Kopi,27000,0.33,2022-01-01
+Teh Lemon,Non-Kopi,18000,0.2,2022-01-01
+Red Velvet Latte,Non-Kopi,29000,0.35,2022-01-01
+Croissant Butter,Makanan,22000,0.42,2022-01-01
+Roti Bakar Cokelat Keju,Makanan,20000,0.38,2022-01-01
+Pisang Goreng Keju,Makanan,18000,0.35,2022-01-01
+Nasi Ayam Sambal Matah,Makanan,35000,0.45,2022-01-01
+Es Kopi Pandan,Kopi,27000,0.31,2025-05-01
